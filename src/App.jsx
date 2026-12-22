@@ -257,9 +257,9 @@ const EXPERIENCE = [
     role: 'B.S. Computer Science · Honors College',
     org: 'Georgia State University',
     location: 'Atlanta, GA',
-    range: 'Aug 2023 – May 2026',
+    range: 'Aug 2023 – Aug 2026',
     bullets: [
-      'GPA: 3.5 | GSU Honors College',
+      "GPA: 3.36 | GSU Honors College | Dean's List (Spring 2026) | President's List (Summer 2026)",
       'Relevant coursework: Data Structures & Algorithms, Data Science, Probability & Statistics, Software Engineering, Database Systems',
     ],
   },
