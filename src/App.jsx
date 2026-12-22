@@ -211,15 +211,32 @@ const PROJECTS = [
 
 const EXPERIENCE = [
   {
-    role: 'Account Manager',
+    role: 'Programming Instructor',
+    org: 'theCoderSchool',
+    location: 'Johns Creek / Suwanee, GA',
+    range: 'Nov 2026 – Dec 2026',
+    bullets: [
+      'Taught Python, Java, and JavaScript to students ages 6 to 18, guiding each through projects they built themselves',
+    ],
+  },
+  {
+    role: 'Senior Account Manager',
     org: 'Rising Force Direct',
     logo: risingForceLogo,
     location: 'Atlanta, GA',
-    range: 'Aug 2026 – Present',
+    range: 'Aug 2026 – Nov 2026',
     bullets: [
-      'Promoted to leadership in first week, clearing the company Alpha standard of $1,700+ in sales',
-      'Delivered sales pitches to consumers for AT&T Fiber and Premium 2.0',
-      'Built SaaS pitching experience, sharpening both technical depth and sales acumen',
+      'Promoted into leadership in the first week selling AT&T Fiber, then built and developed a team of representatives',
+    ],
+  },
+  {
+    role: 'Software Engineer Intern',
+    org: 'AskTroosh',
+    location: 'Alpharetta, GA',
+    range: 'Oct 2025 – May 2026',
+    bullets: [
+      'Built a React product page for a TikTok live auction seller that shows item details when Python reads a scanned SKU',
+      'Gathered requirements from the owner and wrote the shipment grouping that matches sold items to buyers',
     ],
   },
   {
@@ -234,13 +251,13 @@ const EXPERIENCE = [
     ],
   },
   {
-    role: 'Web Developer Consultant',
+    role: 'Freelance Web Developer',
     org: 'NGAO Security LLC',
     location: 'Atlanta, GA',
     range: 'Apr 2025 – Aug 2025',
     bullets: [
-      "Rebuilt the company's client-facing website from scratch in HTML, CSS, and JavaScript, redesigning the service request workflow so clients can find a service and submit a request in fewer steps",
-      "Restructured the site's page hierarchy and semantic markup for search indexing and SEO, turning requirements from stakeholder sessions into features shipped in Agile iterations",
+      'Replaced a basic contact page with a full website in HTML, CSS, and JavaScript, including a service request form',
+      'Pitched the site to the owner, gathered his requirements, and delivered it solo, with pages structured for search engines',
     ],
   },
   {
