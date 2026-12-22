@@ -129,7 +129,7 @@ Optional<Long> claimNext(long workerId, Long homeZoneId, Long zoneId) {
     name: 'AI Podcast Clipper',
     file: 'main.py',
     description:
-      'Multi-service pipeline that turns long-form YouTube videos into vertical, captioned short-form clips. A Next.js frontend hands jobs to an Inngest queue, decoupled from a serverless L40S GPU backend on Modal via an S3-key contract. The GPU chain runs WhisperX transcription, Gemini moment selection with schema enforcement and model fallback, active-speaker tracking, and FFmpeg vertical reframing with burned-in captions, hardened with bearer-token auth, per-user concurrency limits, and a recovery path for late-finishing jobs.',
+      'Extended an open source app that turns long videos into short captioned clips, adding YouTube import, a configurable watermark, and a cloud deployment across Vercel, Modal, and AWS S3. Made AI clip selection reliable with a strict JSON schema, retries across several Gemini models, a parser that rescues cut off responses, and a filter for clip length. Added a recovery path to the job queue so clips that finish after a request times out still reach the user.',
     tech: ['Next.js', 'TypeScript', 'Python', 'Modal', 'Inngest', 'S3'],
     github: 'https://github.com/2u5hi/ai-podcast-clipper',
     snippet: `def process_clip(base_dir, src_video, s3_key, start, end,
