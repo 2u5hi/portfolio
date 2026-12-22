@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import headshot from './assets/headshot.png'
 import risingForceLogo from './assets/rising-force-direct.png'
+import coderSchoolLogo from './assets/the-coder-school.png'
 import './App.css'
 
 const FEATURED = [
@@ -213,6 +214,7 @@ const EXPERIENCE = [
   {
     role: 'Programming Instructor',
     org: 'theCoderSchool',
+    logo: coderSchoolLogo,
     location: 'Johns Creek / Suwanee, GA',
     range: 'Nov 2026 – Dec 2026',
     bullets: [
