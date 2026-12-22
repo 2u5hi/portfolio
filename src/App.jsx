@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import headshot from './assets/headshot.png'
 import risingForceLogo from './assets/rising-force-direct.png'
 import coderSchoolLogo from './assets/the-coder-school.png'
+import askTrooshLogo from './assets/asktroosh.png'
 import './App.css'
 
 const FEATURED = [
@@ -234,6 +235,7 @@ const EXPERIENCE = [
   {
     role: 'Software Engineer Intern',
     org: 'AskTroosh',
+    logo: askTrooshLogo,
     location: 'Alpharetta, GA',
     range: 'Oct 2025 – May 2026',
     bullets: [
