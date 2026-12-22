@@ -412,7 +412,7 @@ export default function App() {
             <button className="btn-nav">Resume ▾</button>
             <ul className="resume-menu">
               <li>
-                <a href="/Dhanush_Annoji_SWE_Resume_2026-10-29.pdf" target="_blank" rel="noreferrer">
+                <a href="/Dhanush_Annoji_SWE_Resume_2026-12-22.pdf" target="_blank" rel="noreferrer">
                   Software Engineer
                 </a>
               </li>
