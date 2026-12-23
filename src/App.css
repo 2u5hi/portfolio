@@ -132,8 +132,11 @@
   .navbar {
     padding: 0 24px;
   }
-  .nav-links {
+  .nav-links > li:not(.resume-dropdown) {
     display: none;
+  }
+  .resume-dropdown:focus-within .resume-menu {
+    display: flex;
   }
 }
 
